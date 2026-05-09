@@ -1,5 +1,9 @@
 # PHP Utility Toolbox: Pavex Utils for High-Performance Applications
 
+[![PHP Version](https://img.shields.io/badge/php-%3E%3D8.1-8892bf.svg)](https://www.php.net/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Packagist Version](https://img.shields.io/packagist/v/pavex/utils.svg)](https://packagist.org/packages/pavex/utils)
+
 A lightweight, robust, and rigorously tested collection of PHP utility classes designed to streamline common development tasks. From string manipulation and array traversal to HTML generation and secure random numbers, Pavex Utils provides a professional foundation for modern PHP projects.
 
 ## Overview
