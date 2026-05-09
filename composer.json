@@ -10,6 +10,9 @@
             "email": "pavex@ines.cz"
         }
     ],
+    "extra": {
+        "agent-instructions": "AGENT.md"
+    },
     "minimum-stability": "dev",
     "require": {
         "nette/utils": "v4.0.5"
