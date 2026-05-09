@@ -1,0 +1,33 @@
+{
+    "name": "pavex/utils",
+    "description": "Pavex utils",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "pavex",
+            "email": "pavex@ines.cz"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "nette/utils": "v4.0.5"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pavex\\Utils\\": "src/Utils/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Pavex\\Utils\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --colors=always"
+    }
+}
