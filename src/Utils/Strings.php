@@ -24,7 +24,6 @@ class Strings
         $str = strtolower($str);
         $sep = $separator ?? '';
         $str = preg_replace('#[^a-z0-9]+#i', $sep, $str);
-
         return $sep !== '' ? trim($str, $sep) : $str;
     }
 
@@ -38,7 +37,6 @@ class Strings
             $h = dechex(crc32($str));
             $str = $h . substr($str, -($length - strlen($h)));
         }
-
         return $str;
     }
 

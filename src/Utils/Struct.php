@@ -20,7 +20,6 @@ class Struct extends StdClass
         foreach ($array as $k => $v) {
             $o->{$k} = is_array($v) && !array_is_list($v) ? self::fromAssocArray($v) : $v;
         }
-
         return $o;
     }
 
@@ -35,7 +34,6 @@ class Struct extends StdClass
             }
             $v = $v->{$k};
         }
-
         return $v;
     }
 

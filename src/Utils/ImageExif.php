@@ -17,7 +17,6 @@ class ImageExif
         if (function_exists('exif_read_data')) {
             return exif_read_data($source) ?: null;
         }
-
         return null;
     }
 

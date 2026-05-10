@@ -28,7 +28,6 @@ class Hash
             $hash .= $chunk;
             $salt .= '.';
         }
-
         return substr($hash, 0, $length);
     }
 
@@ -52,7 +51,6 @@ class Hash
             $base64 = base64_encode(hex2bin($hash));
             $result .= preg_replace('/[^a-zA-Z]/', '', $base64);
         }
-
         return substr($result, 0, $length);
     }
 

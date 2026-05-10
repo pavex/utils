@@ -22,7 +22,6 @@ class Lock
     private static function getFilename(string $name): string
     {
         $tempdir = self::$tempdir ?: sys_get_temp_dir();
-
         return $tempdir . DIRECTORY_SEPARATOR . $name;
     }
 
@@ -52,7 +51,6 @@ class Lock
         if ($file_time === false) {
             return false;
         }
-
         return ($file_time + $expiration) >= time();
     }
 

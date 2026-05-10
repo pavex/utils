@@ -25,7 +25,6 @@ class Arrays
             }
             $v = $v[$k];
         }
-
         return $v;
     }
 

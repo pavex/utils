@@ -23,7 +23,6 @@ class FileTimestamp
     {
         $filename = dirname(self::getServerScriptPath()) . $src;
         $file_time = @filemtime($filename);
-
         return $file_time ?: null;
     }
 

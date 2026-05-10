@@ -98,7 +98,6 @@ class PageContext
     public function getBodyClassAttr(): string
     {
         $classes = $this->getBodyClasses();
-
         return $classes ? ' class="' . $classes . '"' : '';
     }
 
