@@ -1,4 +1,4 @@
-# PHP Utility Toolbox: Pavex Utils for High-Performance Applications
+# PHP Utility Toolbox
 
 [![PHP Version](https://img.shields.io/badge/php-%3E%3D8.1-8892bf.svg)](https://www.php.net/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
