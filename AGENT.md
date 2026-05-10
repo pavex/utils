@@ -1,4 +1,4 @@
-# Agent Guide: Pavex Utils Technical Map
+# Agent Guide: Utils Technical Map
 
 This document provides a high-level overview of the `Pavex\Utils` namespace to help AI agents navigate the codebase and select the correct utility for any given task.
 
